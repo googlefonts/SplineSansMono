@@ -107,7 +107,7 @@ docopt==0.6.2
     # via num2words
 drawbot-skia==0.5.0
     # via -r requirements.in
-filelock==3.13.4
+filelock==4.3.0
     # via youseedee
 font-v==2.1.0
     # via gftools
