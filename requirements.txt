@@ -355,7 +355,7 @@ rstr==3.2.2
     # via stringbrewer
 selenium==4.19.0
     # via diffenator2
-sh==2.0.6
+sh==2.2.4
     # via -r requirements.in
 shaperglot==0.5.0
     # via fontbakery
