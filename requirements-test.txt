@@ -270,7 +270,7 @@ packaging==24.0
     #   gftools
 picosvg==0.22.1
     # via nanoemoji
-pillow==10.3.0
+pillow==13.0.0
     # via
     #   diffenator2
     #   gftools
